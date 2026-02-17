@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>leler</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2b0036, #4b006e);
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.titulo {
+  font-size: 40px;
+}
+
+.botao {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4da6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.mensagem {
+  display: none;
+  margin-top: 30px;
+  max-width: 320px;
+  animation: aparecer 1.5s ease forwards;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.flor {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px auto;
+  transform: scale(0);
+  animation: crescer 1.5s ease forwards;
+}
+
+@keyframes crescer {
+  to { transform: scale(1); }
+}
+
+.petala {
+  width: 50px;
+  height: 50px;
+  background: #ff66b2;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.p1 { top: 0; left: 25px; }
+.p2 { bottom: 0; left: 25px; }
+.p3 { left: 0; top: 25px; }
+.p4 { right: 0; top: 25px; }
+
+.miolo {
+  width: 40px;
+  height: 40px;
+  background: gold;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="titulo">leler</h1>
+
+<button onclick="mostrar()" class="botao">Revelar</button>
+
+<div id="msg" class="mensagem">
+
+<div class="flor">
+<div class="petala p1"></div>
+<div class="petala p2"></div>
+<div class="petala p3"></div>
+<div class="petala p4"></div>
+<div class="miolo"></div>
+</div>
+
+<p>
+eu te amo infinitamente meu amor, com você eu senti o que era amor verdadeiro.
+toda vez que te beijo meu coração bate mais forte e eu percebo o quanto eu te amo
+e quero viver para você.
+</p>
+
+<br>
+
+<a href="https://open.spotify.com/track/3t5xRXzsuZmMDkQzgOX35S" target="_blank">
+<button class="botao">Nossa Música 🎵</button>
+</a>
+
+</div>
+
+<script>
+function mostrar() {
+document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
